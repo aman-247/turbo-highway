@@ -1,33 +1,4 @@
-# Turbo Highway 3D — v2 (UI redesign, vehicles, garage, power-ups, graphics)
-
-This is your existing game, modified in place. The rendering engine (pseudo-3D canvas
-highway), the road/sky/hills/props, traffic (car / auto-rickshaw / "HORN OK PLEASE" truck),
-the chase mode and all original controls are kept. Everything added sits on top of that.
-
-## Files in this ZIP
-
-| File | What it is |
-|---|---|
-| `index.html` | The complete game — one self-contained file, no build step, no external assets, no CDN links, no image or audio files. |
-| `index.backup-original.html` | Your original file, byte-for-byte, kept as the backup. |
-| `README.md` | This file. |
-| `screenshots/` | Reference screenshots of the new UI (menu, garage, gameplay). |
-
-## How to run
-
-1. Unzip the folder.
-2. Double-click `index.html` (or drag it into Chrome / Edge / Firefox / Safari).
-
-That is all — there are no imports, no asset paths and no dependencies to install
-(the original was also a single file, so nothing was lost).
-
-Optional: if you prefer a local server, run `python3 -m http.server` in the folder and
-open `http://localhost:8000/`.
-
-Progress (coins, cars, upgrades, power-up stock, records, graphics setting) is saved in
-the browser's `localStorage` under the same key the old build used (`racing_game_save`),
-so your coins, unlocked cars and high scores carry over. To wipe progress, open the
-browser console and run `localStorage.removeItem('racing_game_save')`, then reload.
+# Turbo Highway 3D — v2 (UI redesign, vehicles, garage, power-ups, graphics.
 
 ## Controls (unchanged)
 
